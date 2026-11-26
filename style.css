@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #176b45;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation */
+nav {
+    background-color: #104d32;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Home Section */
+.hero {
+    min-height: 470px;
+    background: #e2f2e7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 35px;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero h2 {
+    color: #176b45;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #176b45;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background-color: #104d32;
+}
+
+.secondary {
+    background: transparent;
+    color: #176b45;
+    border: 2px solid #176b45;
+}
+
+.secondary:hover {
+    background: #176b45;
+    color: white;
+}
+
+/* General Sections */
+section {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #176b45;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* Three R's Section */
+.three-r {
+    background-color: #edf5ef;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.three-r h2 {
+    color: #176b45;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Card Arrangement */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual Cards */
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #176b45;
+    margin: 15px 0;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* Separate Form Pages */
+.form-page {
+    max-width: 950px;
+    margin: auto;
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.form-page iframe {
+    width: 100%;
+    min-height: 750px;
+    border: none;
+    margin: 25px 0;
+    background: white;
+}
+
+/* Footer */
+footer {
+    background-color: #104d32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 35px 6%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .form-page {
+        padding: 30px 3%;
+    }
+
+    .form-page iframe {
+        min-height: 750px;
+    }
+}
